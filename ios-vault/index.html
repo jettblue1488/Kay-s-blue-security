@@ -12,9 +12,9 @@
     <header><div class="mark">G</div><div><h1>Ghost Vault</h1><p>Private space · local encryption prototype</p></div></header>
     <section id="setup" class="panel hidden">
       <h2>Create your vault</h2>
-      <p class="muted">Set two different PINs. Your private PIN opens the encrypted vault. Your decoy PIN opens an empty screen.</p>
+      <p class="muted">Set three different PINs. Private opens your files, decoy opens an empty screen, and duress wipes this app’s encrypted container.</p>
       <label>Private PIN<input id="primaryPin" inputmode="numeric" type="password" minlength="6" maxlength="12" autocomplete="new-password" placeholder="At least 6 digits"></label>
-      <label>Decoy PIN<input id="decoyPin" inputmode="numeric" type="password" minlength="6" maxlength="12" autocomplete="new-password" placeholder="A different 6+ digit PIN"></label>
+      <label>Decoy PIN<input id="decoyPin" inputmode="numeric" type="password" minlength="6" maxlength="12" autocomplete="new-password" placeholder="A different 6+ digit PIN"></label>\n      <label>Duress wipe PIN<input id="duressPin" inputmode="numeric" type="password" minlength="6" maxlength="12" autocomplete="new-password" placeholder="A third, different 6+ digit PIN"></label>
       <button id="createVault">Create vault</button>
       <p id="setupError" class="error" role="alert"></p>
     </section>
